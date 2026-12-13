@@ -1,6 +1,6 @@
 # HomePage
 
-本仓库是 Andy Yang 的**个人工具门户网站**，用于集中展示并快速打开其他工具仓库：
+本仓库是**个人工具门户网站**，用于集中展示并快速打开其他工具仓库：
 
 - [SVG 代码库](https://andyang1090.github.io/SVG-Box/)
 - [Power Apps 组件库](https://andyang1090.github.io/PowerApps-Component-Box/)
