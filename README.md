@@ -5,7 +5,7 @@
 - [SVG 代码库](https://andyang1090.github.io/SVG-Box/)
 - [Power Apps 组件库](https://andyang1090.github.io/PowerApps-Component-Box/)
 - [Power Platform Toolbox](https://andyang1090.github.io/power-platform-toolbox/)
-- [WebMap · 厂图（plant-map）](https://andyang1090.github.io/plant-map/)
+- [WebMap（plant-map）](https://andyang1090.github.io/plant-map/)
 - [Power Formula Explorer](https://andyang1090.github.io/Power-Formula-Explorer/)
 
 整个门户只有一个 `index.html` 文件，不依赖外部字体或 CDN，直接用浏览器打开即可。
